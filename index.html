@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>我的跨境独立站</title>
+    <!-- 加这里 ↓ -->
+    <meta name="description" content="High-quality products for global customers with secure PayPal payment, fast international shipping, and premium after-sales service.">
+</head>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            padding: 40px 0;
+            background-color: #2c3e50;
+            color: white;
+            margin-bottom: 40px;
+        }
+        .product-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+            margin-bottom: 60px;
+        }
+        .product-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            overflow: hidden;
+            width: 350px;
+            transition: transform 0.3s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        .product-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            background-color: #e9ecef;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #6c757d;
+            font-size: 18px;
+        }
+        .product-info {
+            padding: 20px;
+        }
+        .product-title {
+            font-size: 22px;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+        .product-desc {
+            font-size: 14px;
+            color: #6c757d;
+            margin-bottom: 15px;
+        }
+        .product-price {
+            font-size: 24px;
+            font-weight: bold;
+            color: #e74c3c;
+            margin-bottom: 20px;
+        }
+        .paypal-button-container {
+            text-align: center;
+        }
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            background-color: #2c3e50;
+            color: white;
+            margin-top: 60px;
+        }
+        @media (max-width: 768px) {
+            .product-card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Welcome to My Store</h1>
+            <p>High-Quality Products for Global Customers</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="product-section">
+            <!-- 商品1：可复制这个卡片添加更多商品 -->
+            <div class="product-card">
+                <div class="product-img">
+                    Product Image Placeholder
+                </div>
+                <div class="product-info">
+                    <h2 class="product-title">Your Product Name</h2>
+                    <p class="product-desc">
+                        This is a high-quality product perfect for your daily use. 
+                        Durable, stylish, and designed for global customers.
+                    </p>
+                    <div class="product-price">$29.99</div>
+                    <div class="paypal-button-container">
+                        <!-- 👇 替换成你自己的PayPal按钮代码 -->
+                        <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+                            <input type="hidden" name="cmd" value="_s-xclick">
+                            <input type="hidden" name="hosted_button_id" value="YOUR_PAYPAL_BUTTON_ID">
+                            <input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_buynowCC_LG.gif" border="0" name="submit" alt="PayPal - The safer, easier way to pay online!">
+                            <img alt="" border="0" src="https://www.paypalobjects.com/en_US/i/scr/pixel.gif" width="1" height="1">
+                        </form>
+                        <!-- 👆 替换成你自己的PayPal按钮代码 -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- 商品2：复制上面的卡片，修改信息即可添加第二个商品 -->
+            <div class="product-card">
+                <div class="product-img">
+                    Product Image Placeholder
+                </div>
+                <div class="product-info">
+                    <h2 class="product-title">Second Product Name</h2>
+                    <p class="product-desc">
+                        Another amazing product with premium quality. 
+                        Ideal for international shipping and global sales.
+                    </p>
+                    <div class="product-price">$49.99</div>
+                    <div class="paypal-button-container">
+                        <!-- 👇 替换成第二个商品的PayPal按钮代码 -->
+                        <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+                            <input type="hidden" name="cmd" value="_s-xclick">
+                            <input type="hidden" name="hosted_button_id" value="YOUR_SECOND_BUTTON_ID">
+                            <input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_buynowCC_LG.gif" border="0" name="submit" alt="PayPal - The safer, easier way to pay online!">
+                            <img alt="" border="0" src="https://www.paypalobjects.com/en_US/i/scr/pixel.gif" width="1" height="1">
+                        </form>
+                        <!-- 👆 替换成第二个商品的PayPal按钮代码 -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 My Cross-Border Store. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
